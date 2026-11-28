@@ -1,18 +1,18 @@
 {
  "repos": [
   {
+   "name": "expense_tracker",
+   "language": "CSS",
+   "stars": 0,
+   "fork": false,
+   "pushed": "2026-11-28"
+  },
+  {
    "name": "srivathsa12",
    "language": "Python",
    "stars": 0,
    "fork": false,
-   "pushed": "2026-11-27"
-  },
-  {
-   "name": "expense_tracker",
-   "language": "HTML",
-   "stars": 0,
-   "fork": false,
-   "pushed": "2026-11-26"
+   "pushed": "2026-11-28"
   },
   {
    "name": "llm-playground",
@@ -318,5 +318,5 @@
    "n": 0
   }
  ],
- "synced": "2026-11-28"
+ "synced": "2026-11-29"
 }
