@@ -1,18 +1,18 @@
 {
  "repos": [
   {
-   "name": "paper-portfolio",
-   "language": "TypeScript",
+   "name": "srivathsa12",
+   "language": "Python",
    "stars": 0,
    "fork": false,
    "pushed": "2026-12-24"
   },
   {
-   "name": "srivathsa12",
-   "language": "Python",
+   "name": "paper-portfolio",
+   "language": "TypeScript",
    "stars": 0,
    "fork": false,
-   "pushed": "2026-12-23"
+   "pushed": "2026-12-24"
   },
   {
    "name": "llm-playground",
@@ -477,77 +477,7 @@
    "detail": "commits",
    "date": "2026-11-24",
    "n": 1
-  },
-  {
-   "type": "PUSH",
-   "repo": "expense_tracker",
-   "detail": "commits",
-   "date": "2026-11-24",
-   "n": 1
-  },
-  {
-   "type": "PUSH",
-   "repo": "expense_tracker",
-   "detail": "commits",
-   "date": "2026-11-24",
-   "n": 1
-  },
-  {
-   "type": "PUSH",
-   "repo": "expense_tracker",
-   "detail": "commits",
-   "date": "2026-11-24",
-   "n": 1
-  },
-  {
-   "type": "PUSH",
-   "repo": "expense_tracker",
-   "detail": "commits",
-   "date": "2026-11-24",
-   "n": 1
-  },
-  {
-   "type": "PUSH",
-   "repo": "expense_tracker",
-   "detail": "commits",
-   "date": "2026-11-24",
-   "n": 1
-  },
-  {
-   "type": "PUSH",
-   "repo": "expense_tracker",
-   "detail": "commits",
-   "date": "2026-11-24",
-   "n": 1
-  },
-  {
-   "type": "PUSH",
-   "repo": "expense_tracker",
-   "detail": "commits",
-   "date": "2026-11-24",
-   "n": 1
-  },
-  {
-   "type": "PUSH",
-   "repo": "expense_tracker",
-   "detail": "commits",
-   "date": "2026-11-24",
-   "n": 1
-  },
-  {
-   "type": "PUSH",
-   "repo": "expense_tracker",
-   "detail": "commits",
-   "date": "2026-11-24",
-   "n": 1
-  },
-  {
-   "type": "PUSH",
-   "repo": "digital-detective-8490",
-   "detail": "commits",
-   "date": "2026-11-23",
-   "n": 1
   }
  ],
- "synced": "2026-12-25"
+ "synced": "2026-12-26"
 }
